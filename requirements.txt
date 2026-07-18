@@ -1,0 +1,10 @@
+pandas
+numpy
+python-binance
+requests
+pytest
+matplotlib
+jupyter
+gymnasium
+stable-baselines3[extra]
+torch
