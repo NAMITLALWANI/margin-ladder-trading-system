@@ -1,0 +1,46 @@
+[
+  {
+    "window": "holdout_2026",
+    "description": "Holdout: Jan\u2013Jul 2026 (unseen future regime)",
+    "total_trades": 2093,
+    "win_rate": 15.57572861920688,
+    "mean_return": 148.13961529375547,
+    "median_return": -2.1055219102089713,
+    "max_return": 317635.99267655215,
+    "min_return": -100.0,
+    "liquidations": 6
+  },
+  {
+    "window": "luna_crash_2022",
+    "description": "Black Swan: Terra/LUNA Collapse (May 5\u201315, 2022)",
+    "total_trades": 2240,
+    "win_rate": 16.16071428571429,
+    "mean_return": -13.838978206113254,
+    "median_return": -3.5224801716342737,
+    "max_return": 121.01712864147025,
+    "min_return": -100.0,
+    "liquidations": 179
+  },
+  {
+    "window": "ftx_crash_2022",
+    "description": "Black Swan: FTX Insolvency (Nov 5\u201315, 2022)",
+    "total_trades": 2244,
+    "win_rate": 17.825311942959,
+    "mean_return": -9.379440367016622,
+    "median_return": -3.1481420782142284,
+    "max_return": 533.2284883843163,
+    "min_return": -100.0,
+    "liquidations": 95
+  },
+  {
+    "window": "bull_run_2021",
+    "description": "Bull Market: BTC $30k\u2192$69k (Oct 1\u2013Nov 10, 2021)",
+    "total_trades": 2217,
+    "win_rate": 7.171853856562922,
+    "mean_return": -7.069283495051412,
+    "median_return": -5.30000958823634,
+    "max_return": 43.95682114235068,
+    "min_return": -100.0,
+    "liquidations": 14
+  }
+]
