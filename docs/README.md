@@ -1,18 +1,7 @@
-# Margin Ladder Trading Documentation Index
+# Margin Ladder Trading: Documentation
 
-Welcome to the documentation repository for the **Margin Ladder Trading** autonomous reinforcement learning system.
+- **[PPO_7 20M-timestep benchmark report](PPO7_20M_Benchmark_Report.md)**: final in-training metrics for the V5 architecture.
+- **[Training history report](training_history/Report.md)**: how the model evolved from PPO_1 onward, including reward-exploitation bugs and their fixes.
+- **[Overnight training log](training_history/overnight_log.md)**: raw notes from long training runs.
 
-## 📚 Document Index
-
-### 1. Model Evolution & Historical Archive
-* **[Master Evolution Archive (PPO_1 to PPO_6 & V5 Architecture)](file:///Users/nileshlalwani/.gemini/antigravity-ide/scratch/margin_ladder_trading/docs/training_history/00_master_evolution_archive.md)**  
-  An exhaustive technical encyclopedia documenting:
-  * The historical progression from PPO_1 through PPO_6.
-  * Deep-dive forensic diagnosis of PPO_6 (The 20-Million Timestep run).
-  * Root causes of reward exploitation (140-rung fee hemorrhage, 44-hour zombie holds, all-in win farming).
-  * The mathematical and architectural specifications of the **V5 Pure Economic Architecture** prepared for PPO_7.
-  * A comprehensive 10-dimension comparison matrix across all iterations.
-  * Guidelines and forensic checklists for evaluating future PPO checkpoints.
-
----
-*Documentation maintained automatically alongside core system upgrades.*
+Out-of-sample results are summarised in the [main README](../README.md#out-of-sample-the-honest-test).
